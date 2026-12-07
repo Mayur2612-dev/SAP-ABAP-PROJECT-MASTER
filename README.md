@@ -1,3 +1,2 @@
-# SAP-ABAP-Projects
-Projects in SAP ABAP
+
 # SAP-ABAP-PROJECT-MASTER
